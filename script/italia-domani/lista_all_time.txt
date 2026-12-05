@@ -613,6 +613,8 @@ https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_Quad
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_QuadroFinProgrammazione_v11.xlsx
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_QuadroFinProgrammazione_v12.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_QuadroFinProgrammazione_v12.xlsx
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_QuadroFinProgrammazione_v13.json
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_QuadroFinProgrammazione_v13.xlsx
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_avanzamento_indicatori_comuni.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_avanzamento_indicatori_comuni_v7.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_avanzamento_indicatori_comuni_v7.xlsx
@@ -1939,6 +1941,9 @@ https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_luglio24/TAG_soste
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_maggio25/PNRR_Spesa_per_misura_PNRR.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_maggio25/PNRR_Spesa_per_misura_PNRR_v4.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_maggio25/PNRR_Spesa_per_misura_PNRR_v4.xlsx
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_maggio26/OpenData_PNRR_QuadroFinProgrammazione.csv
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_maggio26/OpenData_PNRR_QuadroFinProgrammazione_v12.json
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_maggio26/OpenData_PNRR_QuadroFinProgrammazione_v12.xlsx
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo24/OpenData_PNC_Aggiudicatari.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo24/OpenData_PNC_Aggiudicatari.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo24/OpenData_PNC_Aggiudicatari.xlsx
