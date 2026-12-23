@@ -233,9 +233,6 @@ https://www.italiadomani.gov.it/content/dam/sogei-ng/open_data__/PNRR_Progetti-U
 https://www.italiadomani.gov.it/content/dam/sogei-ng/open_data__/PNRR_Progetti-Universo_REGIS_v5.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/open_data__/PNRR_Soggetti-Universo_REGIS_v5.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/open_data__/PNRR_Soggetti-Universo_REGIS_v5.json
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/Mappatura_PNRR_SNSvS_Agenda2030.csv
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/Mappatura_PNRR_SNSvS_Agenda2030_v7.json
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/Mappatura_PNRR_SNSvS_Agenda2030_v7.xlsx
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNC_Aggiudicatari.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNC_Aggiudicatari_v2.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNC_Aggiudicatari_v2.xlsx
@@ -260,12 +257,6 @@ https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNC_Subap
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_QuadroFinProgrammazione.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_QuadroFinProgrammazione_v13.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_QuadroFinProgrammazione_v13.xlsx
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_avanzamento_indicatori_comuni.csv
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_avanzamento_indicatori_comuni_v9.json
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_avanzamento_indicatori_comuni_v9.xlsx
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_map_indicatori_comuni.csv
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_map_indicatori_comuni_v10.json
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_map_indicatori_comuni_v10.xlsx
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/PNRR_CSR.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/PNRR_CSR_v03.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/PNRR_CSR_v03.xlsx
@@ -278,9 +269,6 @@ https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/PNRR_Map_Indicator
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/PNRR_PRATT.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/PNRR_PRATT_v8.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/PNRR_PRATT_v8.xlsx
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/TAG_sostegno_clima_digitale.csv
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/TAG_sostegno_clima_digitale_v09.json
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/TAG_sostegno_clima_digitale_v09.xlsx
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_/pnrr_aggiudicatari_gare-universo_regis_v2/PNRR_Aggiudicatari_Gare-Universo_REGIS_v3.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_/pnrr_aggiudicatari_gare-universo_regis_v2/PNRR_Aggiudicatari_Gare-Universo_REGIS_v3.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_/pnrr_aggiudicatari_gare-universo_regis_v2/PNRR_Aggiudicatari_Gare-Universo_REGIS_v3.xlsx
@@ -864,6 +852,9 @@ https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_giugno26/PNRR_Sogg
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_giugno26/PNRR_Subappaltatori_Gare.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_giugno26/PNRR_Subappaltatori_Gare_v12.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_giugno26/PNRR_Subappaltatori_Gare_v12.xlsx
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_giugno26/TAG_sostegno_clima_digitale.csv
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_giugno26/TAG_sostegno_clima_digitale_v09.json
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_giugno26/TAG_sostegno_clima_digitale_v09.xlsx
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_luglio24/OpenData_PNRR_QuadroFinProgrammazione.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_luglio24/OpenData_PNRR_QuadroFinProgrammazione_v07.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_luglio24/OpenData_PNRR_QuadroFinProgrammazione_v07.xlsx
@@ -930,6 +921,9 @@ https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_luglio24/PNRR_Spes
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_luglio24/TAG_sostegno_clima_digitale.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_luglio24/TAG_sostegno_clima_digitale_v06.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_luglio24/TAG_sostegno_clima_digitale_v06.xlsx
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_luglio26/Mappatura_PNRR_SNSvS_Agenda2030.csv
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_luglio26/Mappatura_PNRR_SNSvS_Agenda2030_v7.json
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_luglio26/Mappatura_PNRR_SNSvS_Agenda2030_v7.xlsx
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_maggio25/PNRR_Spesa_per_misura_PNRR.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_maggio25/PNRR_Spesa_per_misura_PNRR_v4.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_maggio25/PNRR_Spesa_per_misura_PNRR_v4.xlsx
@@ -1081,6 +1075,12 @@ https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo25/PNRR_Subap
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo25/TAG_sostegno_clima_digitale.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo25/TAG_sostegno_clima_digitale_v08.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo25/TAG_sostegno_clima_digitale_v08.xlsx
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo26/OpenData_PNRR_avanzamento_indicatori_comuni.csv
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo26/OpenData_PNRR_avanzamento_indicatori_comuni_v9.json
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo26/OpenData_PNRR_avanzamento_indicatori_comuni_v9.xlsx
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo26/OpenData_PNRR_map_indicatori_comuni.csv
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo26/OpenData_PNRR_map_indicatori_comuni_v10.json
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo26/OpenData_PNRR_map_indicatori_comuni_v10.xlsx
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo26/PNRR_MeT_OAprogrammazione.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo26/PNRR_MeT_OAprogrammazione_v16.json
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo26/PNRR_MeT_OAprogrammazione_v16.xlsx

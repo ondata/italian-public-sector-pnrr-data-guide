@@ -1,6 +1,6 @@
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_giugno26/PNRR_Aggiudicatari_Gare.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNC_Aggiudicatari.csv
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_avanzamento_indicatori_comuni.csv
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo26/OpenData_PNRR_avanzamento_indicatori_comuni.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNC_DescrizioneProgrammi.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/_opendata_/OpenData_PNC_Obiettivi_v2.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNC_QuadroFinanziario.csv
@@ -35,10 +35,10 @@ https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_giugno26/PNRR_Iter
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/PNRR_Lista_Reg_UE.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_giugno26/PNRR_Localizzazione.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNC_LocalizzazioneGeografica.csv
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/OpenData_PNRR_map_indicatori_comuni.csv
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo26/OpenData_PNRR_map_indicatori_comuni.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/PNRR_Map_Indicatori_Target.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_marzo26/PNRR_MeT_OAprogrammazione.csv
-https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/Mappatura_PNRR_SNSvS_Agenda2030.csv
+https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_luglio26/Mappatura_PNRR_SNSvS_Agenda2030.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_giugno26/PNRR_Pagamenti_di_Progetto.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/PNRR_PRATT.csv
 https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata_giugno26/PNRR_Progetti.csv
